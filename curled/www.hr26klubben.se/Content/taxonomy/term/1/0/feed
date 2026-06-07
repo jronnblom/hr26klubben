@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://www.hr26klubben.se/Content"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>HR26-klubben - Båtsnack!</title>
+ <link>http://www.hr26klubben.se/Content/taxonomy/term/1/0</link>
+ <description>Här är en ny möjlighet att möta HR26 vänner för att byta idéer, fråga, diskutera, inspireras...
+Välkomna att delta</description>
+ <language>sv</language>
+<item>
+ <title>För oss som har en HR26!</title>
+ <link>http://www.hr26klubben.se/Content/node/10</link>
+ <description>&lt;p&gt;H&amp;auml;r &amp;auml;r en ny m&amp;ouml;jlighet att m&amp;ouml;ta HR26 v&amp;auml;nner f&amp;ouml;r att byta id&amp;eacute;er, fr&amp;aring;ga, diskutera, inspireras... V&amp;auml;lkomna att delta!&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://www.hr26klubben.se/Content/node/10&quot; target=&quot;_blank&quot;&gt;läs mer&lt;/a&gt;&lt;/p&gt;</description>
+ <comments>http://www.hr26klubben.se/Content/node/10#comments</comments>
+ <category domain="http://www.hr26klubben.se/Content/taxonomy/term/1">Båtsnack!</category>
+ <pubDate>Sun, 28 Dec 2008 17:10:35 +0000</pubDate>
+ <dc:creator>webmaster</dc:creator>
+ <guid isPermaLink="false">10 at http://www.hr26klubben.se/Content</guid>
+</item>
+</channel>
+</rss>
